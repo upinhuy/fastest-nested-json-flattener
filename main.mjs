@@ -76,4 +76,5 @@ for (let i = 0; i < rows.length; i++) {
   lines[i + 1] = cells.join(',');
 }
 
-writeFileSync(outDir + '/' + id + '.out', lines.join('\n') + '\n', 'utf8');
+lines.push('');
+writeFileSync(outDir + '/' + id + '.out', lines.join('\n'), 'utf8');
